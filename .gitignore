@@ -1,0 +1,7 @@
+﻿*.zip
+backup-pre-arvore/
+proposta-*.pdf
+proposta-*.md
+.env
+.env.*
+node_modules/

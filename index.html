@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Josué Cardoso Reis | Psicólogo Clínico — TCC em Macaé (RJ) e Online</title>
+  <meta
+    name="description"
+    content="Psicólogo Josué Cardoso Reis (CRP 05/28223). Psicoterapia individual em Terapia Cognitivo-Comportamental (TCC). Atendimento presencial em Macaé - RJ (Imbetiba) e online."
+  />
+  <meta name="theme-color" content="#FAF8F4" />
+
+  <!-- Favicon Botânico Editorial (arquivo SVG + fallback inline para funcionamento via duplo clique file://) -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link
+    rel="alternate icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'%3E%3Crect width='32' height='32' rx='8' fill='%23FAF8F4'/%3E%3Cpath d='M6.5 24C6.5 15.2 12.8 7.8 23.2 6.8C22.1 16.4 15.8 22.8 6.5 24Z' stroke='%230B2D57' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M17.8 23C21.6 23 26.2 20 27.8 15C23 15 19.3 18.2 17.8 23Z' stroke='%230B2D57' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+  />
+
+  <!-- Open Graph / Compartilhamento Social
+       IMPORTANTE: Após registrar o domínio oficial no Registro.br, substitua
+       https://SEU-DOMINIO-OFICIAL.com.br abaixo pela URL definitiva do site. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Josué Cardoso Reis — Psicólogo Clínico" />
+  <meta property="og:title" content="Josué Cardoso Reis | Psicólogo Clínico — TCC em Macaé (RJ) e Online" />
+  <meta
+    property="og:description"
+    content="Psicoterapia individual em Terapia Cognitivo-Comportamental (TCC). Atendimento presencial em Macaé - RJ (Imbetiba) e online. CRP 05/28223."
+  />
+  <meta property="og:url" content="https://josue-cardoso-psicologo.vercel.app/" />
+  <meta property="og:image" content="https://josue-cardoso-psicologo.vercel.app/assets/og-share.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="800" />
+  <meta property="og:image:height" content="420" />
+  <meta property="og:image:alt" content="Josué Cardoso Reis, Psicólogo Clínico CRP 05/28223 — Terapia Cognitivo-Comportamental em Macaé (RJ) e Online" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Josué Cardoso Reis | Psicólogo Clínico — TCC em Macaé (RJ) e Online" />
+  <meta
+    name="twitter:description"
+    content="Psicoterapia individual em Terapia Cognitivo-Comportamental (TCC). Atendimento presencial em Macaé - RJ (Imbetiba) e online. CRP 05/28223."
+  />
+  <meta name="twitter:image" content="https://josue-cardoso-psicologo.vercel.app/assets/og-share.jpg" />
+
+  <!-- Fontes Editoriais: Cormorant Garamond + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Dados Estruturados para SEO Local (Macaé - RJ) e Psicologia Clínica -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Psychologist",
+      "name": "Josué Cardoso Reis",
+      "description": "Psicólogo clínico com formação em Terapia Cognitivo-Comportamental (TCC). CRP 05/28223.",
+      "image": "assets/josue-perfil.png",
+      "telephone": "+55-21-99283-3597",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Doutor Luiz Bellegard, 407, Sala 502 — Edifício Tower Century, Imbetiba",
+        "addressLocality": "Macaé",
+        "addressRegion": "RJ",
+        "postalCode": "27913-260",
+        "addressCountry": "BR"
+      },
+      "areaServed": ["Macaé - RJ", "Brasil"],
+      "sameAs": [
+        "https://www.instagram.com/josue.cardosoreis/",
+        "https://www.facebook.com/josuecardosoreis"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a href="#inicio" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Barra de progresso de leitura no topo -->
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress__bar" id="readingProgressBar"></div>
+  </div>
+
+  <!-- Árvore em scrollytelling em viewport completa: raízes e tronco no início; galhos, folhas em camadas e copa exuberante no final -->
+  <canvas class="tree-canvas" id="treeCanvas" data-testid="tree-canvas" aria-hidden="true"></canvas>
+
+  <!-- Indicador discreto de etapa da árvore (recolhe automaticamente ao chegar no rodapé ético) -->
+  <div class="tree-stage" id="treeStage" aria-hidden="true">
+    <span class="tree-stage__label" id="treeStageLabel">Raízes e tronco</span>
+    <span class="tree-stage__track"><span class="tree-stage__bar" id="treeStageBar"></span></span>
+  </div>
+
+  <!-- Cabeçalho Editorial -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#inicio" class="brand" aria-label="Josué Cardoso Reis — Início">
+        <svg class="brand__leaf" viewBox="0 0 28 24" fill="none" aria-hidden="true">
+          <path d="M4 20C4 12 10 5 20 4C19 13 13 19 4 20Z" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M4 20C9 15 13 11 17 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M15 19C18.5 19 23 16.2 24.5 11.5C20 11.5 16.5 14.5 15 19Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="brand__text">
+          <span class="brand__name">Josué Cardoso Reis</span>
+          <span class="brand__credential">Psicólogo Clínico · <span class="mono">CRP 05/28223</span></span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#identificacao" class="site-nav__link">Quando buscar</a>
+        <a href="#abordagem" class="site-nav__link">A abordagem TCC</a>
+        <a href="#sobre" class="site-nav__link">Sobre</a>
+        <a href="#atendimento" class="site-nav__link">Macaé e Online</a>
+        <a href="#duvidas" class="site-nav__link">Dúvidas</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a
+          href="https://wa.me/5521992833597?text=Ol%C3%A1%2C%20Josu%C3%A9.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20saber%20sobre%20disponibilidade%20para%20psicoterapia."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--primary btn--sm js-whatsapp-link"
+          data-context="cabecalho"
+        >
+          <span>Agendar conversa</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobileNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="8" x2="20" y2="8" class="menu-toggle__line1"></line>
+            <line x1="4" y1="16" x2="20" y2="16" class="menu-toggle__line2"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navegação móvel" hidden>
+      <div class="container mobile-nav__inner">
+        <a href="#identificacao" class="mobile-nav__link">Quando buscar psicoterapia</a>
+        <a href="#abordagem" class="mobile-nav__link">Como funciona a TCC</a>
+        <a href="#sobre" class="mobile-nav__link">Sobre Josué Cardoso Reis</a>
+        <a href="#atendimento" class="mobile-nav__link">Presencial em Macaé e Online</a>
+        <a href="#duvidas" class="mobile-nav__link">Perguntas frequentes</a>
+        <a
+          href="https://wa.me/5521992833597?text=Ol%C3%A1%2C%20Josu%C3%A9.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20saber%20sobre%20disponibilidade%20para%20psicoterapia."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--primary btn--full js-whatsapp-link"
+        >
+          Falar pelo WhatsApp
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- DOBRA 1: HERO EDITORIAL — TEXTO À ESQUERDA, ÁRVORE RESPIRANDO À DIREITA, CITAÇÃO INTEGRADA -->
+    <section class="hero">
+      <div class="container hero__layout">
+        <div class="hero__content reveal-item">
+          <div class="botanical-divider" aria-hidden="true">
+            <svg viewBox="0 0 28 22" fill="none">
+              <path d="M3 18C3 10.5 8.8 4.5 18.5 3.5C17.5 12 11.8 17.2 3 18Z" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M13.5 17.5C17 17.5 21.2 15 22.8 10.5C18.5 10.5 15 13.2 13.5 17.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="botanical-divider__line"></span>
+            <span class="botanical-divider__text">Terapia Cognitivo-Comportamental</span>
+          </div>
+
+          <h1 class="hero__title">
+            Transforme pensamentos e comportamentos para construir uma vida mais
+            <span class="serene-underline">consciente e leve.</span>
+          </h1>
+
+          <p class="hero__lead">
+            Um espaço clínico seguro de escuta ativa, acolhimento ético e método científico para lidar com a autocobrança, a ansiedade e os padrões que hoje pesam na sua rotina.
+          </p>
+
+          <div class="hero__cta-group">
+            <a
+              href="https://wa.me/5521992833597?text=Ol%C3%A1%2C%20Josu%C3%A9.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20primeira%20conversa."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary js-whatsapp-link"
+            >
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              <span>Agendar primeira sessão</span>
+            </a>
+            <a href="#abordagem" class="btn btn--ghost">
+              <span>Entender como funciona</span>
+            </a>
+          </div>
+
+          <p class="tree-scroll-hint">
+            Role a página e acompanhe: o tronco ganha galhos e folhas até formar a copa no final.
+          </p>
+
+          <dl class="hero__meta">
+            <div class="hero__meta-item">
+              <dt>Presencial</dt>
+              <dd>Macaé — RJ (Imbetiba)</dd>
+            </div>
+            <div class="hero__meta-item">
+              <dt>Online</dt>
+              <dd>Videochamada sigilosa</dd>
+            </div>
+            <div class="hero__meta-item">
+              <dt>Registro ativo</dt>
+              <dd class="mono">CRP 05/28223</dd>
+            </div>
+          </dl>
+
+          <!-- Nota Editorial integrada ao fluxo do Hero, deixando o palco direito 100% aberto para a árvore -->
+          <aside class="editorial-note reveal-item" id="heroParallaxCard" aria-label="Reflexão clínica de Josué Cardoso Reis">
+            <div class="editorial-note__top">
+              <div class="avatar-frame avatar-frame--sm" data-monogram="JC">
+                <img
+                  src="assets/josue-perfil.png"
+                  alt="Foto de Josué Cardoso Reis, Psicólogo Clínico"
+                  class="avatar-frame__img js-portrait-img"
+                  width="54"
+                  height="54"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+              </div>
+              <div class="editorial-note__copy">
+                <blockquote class="editorial-note__quote">
+                  <p class="editorial-note__quote-title">
+                    “Nem toda cobrança é sinal de <em>responsabilidade.</em>”
+                  </p>
+                  <p class="editorial-note__quote-body">
+                    Às vezes, é falta de compreensão consigo mesmo. Nem todo progresso é visível por fora: algumas das maiores mudanças acontecem na maneira como você se enxerga, se respeita e lida com a própria história.
+                  </p>
+                </blockquote>
+                <div class="editorial-note__footer">
+                  <span class="editorial-note__kicker">Josué Cardoso Reis · Reflexão clínica em TCC</span>
+                  <a href="#identificacao" class="editorial-note__action">
+                    Explorar sinais no dia a dia
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 10h10M11 6l4 4-4 4"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Palco Direito do Hero: espaço visual limpo para raízes e base do tronco respirarem como protagonistas -->
+        <div class="hero__stage" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- DOBRA 2: IDENTIFICAÇÃO CLÍNICA (GRADE EDITORIAL DE FILETES FINOS — ÁRVORE VISÍVEL À DIREITA) -->
+    <section class="section section--editorial" id="identificacao">
+      <div class="container">
+        <div class="editorial-column">
+          <div class="section-header reveal-item">
+            <p class="section-eyebrow">Sinais que merecem escuta</p>
+            <h2 class="section-title">
+              Nem sempre é fácil perceber quando a cobrança deixa de ajudar e começa a machucar.
+            </h2>
+            <p class="section-subtitle">
+              Muitas pessoas adiam o cuidado emocional por acreditarem que precisam dar conta de tudo sozinhas. Veja se algum destes momentos conversa com o que você vive hoje:
+            </p>
+          </div>
+
+          <!-- Grade Editorial 2x2 separada por filetes hairline, sem caixas pesadas -->
+          <div class="themes-editorial" data-stagger-group>
+            <article class="theme-entry reveal-stagger">
+              <div class="theme-entry__head">
+                <span class="theme-entry__index mono" aria-hidden="true">01</span>
+                <span class="theme-entry__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                  </svg>
+                </span>
+              </div>
+              <h3 class="theme-entry__title">Autocobrança que não descansa</h3>
+              <p class="theme-entry__text">
+                Sensação constante de estar em dívida consigo mesmo, onde qualquer erro pesa demais e descansar gera culpa imediata.
+              </p>
+              <p class="theme-entry__lens">
+                <strong>Na TCC:</strong> identificamos regras rígidas internas e construímos critérios mais justos e realistas de autoavaliação.
+              </p>
+            </article>
+
+            <article class="theme-entry reveal-stagger">
+              <div class="theme-entry__head">
+                <span class="theme-entry__index mono" aria-hidden="true">02</span>
+                <span class="theme-entry__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 17l6-6 4 4 8-8"/>
+                    <path d="M17 7h4v4"/>
+                  </svg>
+                </span>
+              </div>
+              <h3 class="theme-entry__title">Dificuldade em reconhecer o próprio caminho</h3>
+              <p class="theme-entry__text">
+                Você conquista etapas importantes, mas minimiza cada avanço e mantém o foco apenas no que ainda falta resolver.
+              </p>
+              <p class="theme-entry__lens">
+                <strong>Na TCC:</strong> trabalhamos os filtros mentais de desqualificação do positivo para fortalecer uma autoestima sólida.
+              </p>
+            </article>
+
+            <article class="theme-entry reveal-stagger">
+              <div class="theme-entry__head">
+                <span class="theme-entry__index mono" aria-hidden="true">03</span>
+                <span class="theme-entry__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3c4.97 0 9 3.58 9 8 0 2.38-1.19 4.53-3.08 6.01L18 21l-4.15-2.08c-.6.05-1.22.08-1.85.08-4.97 0-9-3.58-9-8s4.03-8 9-8z"/>
+                  </svg>
+                </span>
+              </div>
+              <h3 class="theme-entry__title">Amor-próprio e limites nas relações</h3>
+              <p class="theme-entry__text">
+                Amor-próprio não é apenas dizer que se ama — é conseguir sustentar escolhas, dizer não sem medo excessivo e respeitar seus limites.
+              </p>
+              <p class="theme-entry__lens">
+                <strong>Na TCC:</strong> desenvolvemos comunicação assertiva e autonomia emocional nos vínculos familiares, afetivos e de trabalho.
+              </p>
+            </article>
+
+            <article class="theme-entry reveal-stagger">
+              <div class="theme-entry__head">
+                <span class="theme-entry__index mono" aria-hidden="true">04</span>
+                <span class="theme-entry__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/>
+                    <path d="M12 12v9"/>
+                    <path d="M8 17l4 4 4-4"/>
+                  </svg>
+                </span>
+              </div>
+              <h3 class="theme-entry__title">Ansiedade, cansaço mental e fins de ciclo</h3>
+              <p class="theme-entry__text">
+                Pensamentos acelerados sobre o futuro, exaustão acumulada e aquela melancolia silenciosa que costuma se intensificar em fechamentos de ciclo.
+              </p>
+              <p class="theme-entry__lens">
+                <strong>Na TCC:</strong> aplicamos estratégias práticas de regulação emocional e organização cognitiva para recuperar clareza.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOBRA 3: O PAPEL DA TERAPIA & COMO FUNCIONA A TCC -->
+    <section class="section" id="abordagem">
+      <div class="container">
+        <div class="editorial-column">
+          <div class="section-header reveal-item">
+            <p class="section-eyebrow">Clareza de método</p>
+            <h2 class="section-title">
+              Terapia não substitui os amigos — e os amigos não substituem a terapia.
+            </h2>
+            <p class="body-prose">
+              Conversar com quem amamos oferece afeto, companhia e pertencimento. Mas existem dores e repetições que o conselho bem-intencionado de um amigo não consegue — e nem deveria — resolver.
+            </p>
+            <p class="body-prose">
+              Na clínica com base na <strong>Terapia Cognitivo-Comportamental (TCC)</strong>, você encontra uma escuta treinada, isenta de julgamentos e orientada por evidências científicas para compreender como seus pensamentos, emoções e atitudes se retroalimentam.
+            </p>
+          </div>
+
+          <!-- Painel Interativo da TCC com acabamento editorial fino -->
+          <div class="perspective-box reveal-item">
+            <div class="perspective-box__tabs" role="tablist" aria-label="Funcionamento e objetivos da psicoterapia em TCC">
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-tcc"
+                id="tab-tcc"
+                class="perspective-tab is-active"
+              >
+                O que acontece na sessão de TCC
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-autonomia"
+                id="tab-autonomia"
+                tabindex="-1"
+                class="perspective-tab"
+              >
+                O objetivo ao longo do processo
+              </button>
+            </div>
+
+            <div id="panel-tcc" role="tabpanel" aria-labelledby="tab-tcc" class="perspective-panel">
+              <p>
+                Mais do que apenas relatar a semana, investigamos juntos os <strong>pensamentos automáticos</strong> e as crenças que disparam sofrimento, testando novas maneiras de interpretar situações e agir diante delas.
+              </p>
+            </div>
+
+            <div id="panel-autonomia" role="tabpanel" aria-labelledby="tab-autonomia" class="perspective-panel" hidden>
+              <p>
+                A TCC é uma abordagem colaborativa e transparente: o foco é que você compreenda o próprio funcionamento emocional e construa <strong>ferramentas reais de autonomia</strong> para a vida fora do consultório.
+              </p>
+            </div>
+          </div>
+
+          <!-- Passos Estruturados em índice editorial com filetes finos -->
+          <ol class="process-steps" data-stagger-group>
+            <li class="process-step reveal-stagger">
+              <span class="process-step__num mono">01</span>
+              <div class="process-step__body">
+                <h3 class="process-step__title">Acolhimento e mapeamento da sua história</h3>
+                <p class="process-step__desc">
+                  Nas primeiras sessões, compreendemos com calma o momento que você atravessa, sua rotina, seus vínculos e o que trouxe você à psicoterapia agora.
+                </p>
+              </div>
+            </li>
+
+            <li class="process-step reveal-stagger">
+              <span class="process-step__num mono">02</span>
+              <div class="process-step__body">
+                <h3 class="process-step__title">Identificação de padrões cognitivos e emocionais</h3>
+                <p class="process-step__desc">
+                  Reconhecemos gatilhos, exigências desproporcionais e hábitos de reação que mantêm a ansiedade, a culpa ou o desgaste emocional ativos.
+                </p>
+              </div>
+            </li>
+
+            <li class="process-step reveal-stagger">
+              <span class="process-step__num mono">03</span>
+              <div class="process-step__body">
+                <h3 class="process-step__title">Reestruturação e prática na vida real</h3>
+                <p class="process-step__desc">
+                  Construímos estratégias aplicáveis ao seu cotidiano, respeitando seu ritmo, seus valores e fortalecendo mudanças consistentes e sustentáveis.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOBRA 4: SOBRE JOSUÉ CARDOSO REIS -->
+    <section class="section section--editorial" id="sobre">
+      <div class="container">
+        <div class="editorial-column">
+          <div class="about-editorial reveal-item">
+            <div class="about-identity">
+              <div class="avatar-frame avatar-frame--lg" data-monogram="JC">
+                <img
+                  src="assets/josue-perfil.png"
+                  alt="Retrato de Josué Cardoso Reis, Psicólogo CRP 05/28223"
+                  class="avatar-frame__img js-portrait-img"
+                  width="172"
+                  height="229"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="about-identity__text">
+                <p class="section-eyebrow">Quem conduz o processo</p>
+                <h2 class="section-title">
+                  Escuta ativa, acolhimento humano e compromisso ético com a sua caminhada.
+                </h2>
+                <p class="about-identity__byline">
+                  <strong>Josué Cardoso Reis</strong> · Psicólogo Clínico · <span class="mono">CRP 05/28223</span>
+                </p>
+              </div>
+            </div>
+
+            <div class="about-body">
+              <p class="body-prose">
+                Sou <strong>Josué Cardoso Reis</strong>, psicólogo clínico (<span class="mono">CRP 05/28223</span>) com formação em Terapia Cognitivo-Comportamental. Acredito que a psicoterapia não existe para encaixar ninguém em fórmulas prontas, mas para ajudar cada pessoa a enxergar a própria história com mais lucidez, respeito e compaixão.
+              </p>
+              <p class="body-prose">
+                No consultório — seja presencialmente em Macaé ou na modalidade online — meu compromisso é oferecer um ambiente sereno, confidencial e estruturado, onde você possa falar sem receio e construir mudanças concretas na forma de pensar, sentir e se posicionar diante da vida.
+              </p>
+            </div>
+
+            <ul class="about-credentials" data-stagger-group>
+              <li class="reveal-stagger">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16.5 5.5l-8.5 8.5-4-4"/>
+                </svg>
+                <span>Formação em Terapia Cognitivo-Comportamental (TCC)</span>
+              </li>
+              <li class="reveal-stagger">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16.5 5.5l-8.5 8.5-4-4"/>
+                </svg>
+                <span>Registro ativo no Conselho Regional de Psicologia do RJ (5ª Região)</span>
+              </li>
+              <li class="reveal-stagger">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16.5 5.5l-8.5 8.5-4-4"/>
+                </svg>
+                <span>Atendimento presencial em Macaé (Imbetiba) e online</span>
+              </li>
+            </ul>
+
+            <div class="about-actions">
+              <a
+                href="https://wa.me/5521992833597?text=Ol%C3%A1%2C%20Josu%C3%A9.%20Li%20sobre%20seu%20trabalho%20no%20site%20e%20gostaria%20de%20conversar%20sobre%20as%20sess%C3%B5es."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary js-whatsapp-link"
+              >
+                <span>Verificar horários disponíveis</span>
+              </a>
+              <a
+                href="https://www.instagram.com/josue.cardosoreis/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--ghost"
+              >
+                <span>Acompanhar reflexões no Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOBRA 5: MODALIDADES DE ATENDIMENTO (SEO LOCAL MACAÉ / IMBETIBA + ONLINE) -->
+    <section class="section" id="atendimento">
+      <div class="container">
+        <div class="editorial-column">
+          <div class="section-header reveal-item">
+            <p class="section-eyebrow">Modalidades de atendimento</p>
+            <h2 class="section-title">
+              Escolha o formato mais confortável para a sua rotina.
+            </h2>
+            <p class="section-subtitle">
+              Tanto no consultório físico em Macaé quanto por videochamada, as sessões seguem o mesmo rigor ético, sigilo profissional e duração individualizada.
+            </p>
+          </div>
+
+          <div class="modality-grid" data-stagger-group>
+            <!-- Presencial Macaé -->
+            <article class="modality-card reveal-stagger">
+              <div class="modality-card__header">
+                <span class="modality-card__kicker">Consultório físico</span>
+                <svg class="modality-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21s-7-5.7-7-11a7 7 0 1 1 14 0c0 5.3-7 11-7 11z"/>
+                  <circle cx="12" cy="10" r="2.5"/>
+                </svg>
+              </div>
+              <h3 class="modality-card__title">Atendimento presencial em Macaé — RJ</h3>
+              <p class="modality-card__desc">
+                Espaço reservado, silencioso e preparado para receber você com conforto e privacidade no bairro Imbetiba.
+              </p>
+              <address class="modality-card__address">
+                <strong>Edifício Tower Century</strong><br />
+                Rua Doutor Luiz Bellegard, 407 — Sala 502<br />
+                Imbetiba, Macaé — RJ · <span class="mono">CEP 27913-260</span>
+              </address>
+              <div class="modality-card__footer">
+                <a
+                  href="https://wa.me/5521992833597?text=Ol%C3%A1%2C%20Josu%C3%A9.%20Gostaria%20de%20saber%20a%20disponibilidade%20para%20atendimento%20PRESENCIAL%20em%20Maca%C3%A9%20(Imbetiba)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline btn--full js-whatsapp-link"
+                >
+                  Consultar horário presencial em Macaé
+                </a>
+              </div>
+            </article>
+
+            <!-- Online -->
+            <article class="modality-card reveal-stagger">
+              <div class="modality-card__header">
+                <span class="modality-card__kicker">Brasil e exterior</span>
+                <svg class="modality-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="12" rx="2"/>
+                  <path d="M8 20h8M12 16v4"/>
+                </svg>
+              </div>
+              <h3 class="modality-card__title">Psicoterapia online por videochamada</h3>
+              <p class="modality-card__desc">
+                Realize suas sessões de onde estiver, sem tempo de deslocamento, com eficácia científica reconhecida e regulamentação do Conselho Federal de Psicologia.
+              </p>
+              <div class="modality-card__details">
+                <p><strong>Como se preparar:</strong> basta um ambiente privativo, conexão estável à internet (celular ou computador) e fones de ouvido para maior conforto.</p>
+              </div>
+              <div class="modality-card__footer">
+                <a
+                  href="https://wa.me/5521992833597?text=Ol%C3%A1%2C%20Josu%C3%A9.%20Gostaria%20de%20saber%20a%20disponibilidade%20para%20psicoterapia%20ONLINE."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline btn--full js-whatsapp-link"
+                >
+                  Consultar horário para sessão online
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOBRA 6: PERGUNTAS FREQUENTES (ACORDEÃO EDITORIAL ABERTO EM FILETES) -->
+    <section class="section section--editorial" id="duvidas">
+      <div class="container">
+        <div class="editorial-column">
+          <div class="section-header reveal-item">
+            <p class="section-eyebrow">Perguntas frequentes</p>
+            <h2 class="section-title">
+              Dúvidas comuns antes de dar o primeiro passo.
+            </h2>
+          </div>
+
+          <div class="faq-list reveal-item" id="faqList">
+            <div class="faq-item">
+              <button class="faq-question" id="faq-btn-1" type="button" aria-expanded="true" aria-controls="faq-panel-1">
+                <span>Como funciona a primeira sessão de psicoterapia?</span>
+                <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true">
+                  <line x1="10" y1="4" x2="10" y2="16" class="faq-icon__v"/>
+                  <line x1="4" y1="10" x2="16" y2="10"/>
+                </svg>
+              </button>
+              <div class="faq-answer is-open" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+                <div class="faq-answer__inner">
+                  <p>
+                    A primeira sessão é um encontro acolhedor e sem pressa para você compartilhar o que motivou sua busca pela terapia, tirar dúvidas sobre a Terapia Cognitivo-Comportamental e alinharmos frequência, horários e objetivos iniciais do acompanhamento.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" id="faq-btn-2" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>Qual é a duração e a frequência das sessões?</span>
+                <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true">
+                  <line x1="10" y1="4" x2="10" y2="16" class="faq-icon__v"/>
+                  <line x1="4" y1="10" x2="16" y2="10"/>
+                </svg>
+              </button>
+              <div class="faq-answer" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+                <div class="faq-answer__inner">
+                  <p>
+                    As sessões são individuais, têm duração média de <span class="mono">50</span> minutos e ocorrem, em geral, uma vez por semana. Conforme você evolui e ganha autonomia emocional, essa frequência pode ser reavaliada em conjunto.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" id="faq-btn-3" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>A terapia online funciona tão bem quanto a presencial?</span>
+                <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true">
+                  <line x1="10" y1="4" x2="10" y2="16" class="faq-icon__v"/>
+                  <line x1="4" y1="10" x2="16" y2="10"/>
+                </svg>
+              </button>
+              <div class="faq-answer" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+                <div class="faq-answer__inner">
+                  <p>
+                    Sim. Estudos clínicos em TCC demonstram equivalência terapêutica entre os atendimentos presenciais e por videochamada, desde que realizados em local reservado. Além disso, o atendimento online segue todas as normas de sigilo do Conselho Federal de Psicologia.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" id="faq-btn-4" type="button" aria-expanded="false" aria-controls="faq-panel-4">
+                <span>Atende planos de saúde ou emite recibo para reembolso?</span>
+                <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true">
+                  <line x1="10" y1="4" x2="10" y2="16" class="faq-icon__v"/>
+                  <line x1="4" y1="10" x2="16" y2="10"/>
+                </svg>
+              </button>
+              <div class="faq-answer" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+                <div class="faq-answer__inner">
+                  <p>
+                    Os atendimentos são particulares, o que garante acompanhamento individualizado com duração integral e liberdade clínica. Caso seu plano de saúde ofereça a modalidade de livre escolha, emitimos recibo oficial com registro <span class="mono">CRP 05/28223</span> para solicitação de reembolso.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" id="faq-btn-5" type="button" aria-expanded="false" aria-controls="faq-panel-5">
+                <span>Como consultar valores e agendar minha sessão?</span>
+                <svg class="faq-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true">
+                  <line x1="10" y1="4" x2="10" y2="16" class="faq-icon__v"/>
+                  <line x1="4" y1="10" x2="16" y2="10"/>
+                </svg>
+              </button>
+              <div class="faq-answer" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+                <div class="faq-answer__inner">
+                  <p>
+                    Em respeito ao Código de Ética Profissional do Psicólogo, valores de honorários são informados diretamente no atendimento individual. Basta clicar em qualquer botão de WhatsApp desta página para receber as informações completas e opções de agenda.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOBRA 7: CONVITE FINAL EMOLDURADO PELA COPA COMPLETA -->
+    <section class="section closing-section" id="convite">
+      <div class="container">
+        <div class="closing-panel reveal-item">
+          <div class="botanical-divider botanical-divider--center" aria-hidden="true">
+            <span class="botanical-divider__line"></span>
+            <svg viewBox="0 0 28 22" fill="none">
+              <path d="M3 18C3 10.5 8.8 4.5 18.5 3.5C17.5 12 11.8 17.2 3 18Z" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M13.5 17.5C17 17.5 21.2 15 22.8 10.5C18.5 10.5 15 13.2 13.5 17.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="botanical-divider__line"></span>
+          </div>
+
+          <h2 class="closing-panel__title">
+            Você também merece reconhecer o quanto já caminhou — e não precisa dar os próximos passos sozinho.
+          </h2>
+          <p class="closing-panel__text">
+            Envie uma mensagem para tirar suas dúvidas com tranquilidade e verificar os horários disponíveis em Macaé (Imbetiba) ou na modalidade online.
+          </p>
+          <div class="closing-panel__actions">
+            <a
+              href="https://wa.me/5521992833597?text=Ol%C3%A1%2C%20Josu%C3%A9.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20agendamento%20de%20psicoterapia."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary js-whatsapp-link"
+            >
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              <span>Falar diretamente com Josué no WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé Ético (Diretrizes CFP/CRP) -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <p class="site-footer__name">Josué Cardoso Reis</p>
+        <p class="site-footer__crp">Psicólogo Clínico · <span class="mono">CRP 05/28223 (5ª Região — RJ)</span></p>
+        <p class="site-footer__bio">
+          Terapia Cognitivo-Comportamental (TCC). Atendimento presencial em Macaé — RJ (Bairro Imbetiba) e psicoterapia online.
+        </p>
+      </div>
+
+      <div class="site-footer__col">
+        <p class="site-footer__heading">Consultório em Macaé</p>
+        <p class="site-footer__info">
+          Rua Doutor Luiz Bellegard, 407, Sala 502<br />
+          Edifício Tower Century — Imbetiba<br />
+          Macaé — RJ · <span class="mono">CEP 27913-260</span>
+        </p>
+      </div>
+
+      <div class="site-footer__col">
+        <p class="site-footer__heading">Canais oficiais</p>
+        <ul class="site-footer__links">
+          <li>
+            <a href="https://www.instagram.com/josue.cardosoreis/" target="_blank" rel="noopener noreferrer">
+              Instagram (@josue.cardosoreis)
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/josuecardosoreis" target="_blank" rel="noopener noreferrer">
+              Facebook (/josuecardosoreis)
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://wa.me/5521992833597?text=Ol%C3%A1%2C%20Josu%C3%A9.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20consulta."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="js-whatsapp-link"
+            >
+              Agendamento via WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container site-footer__ethics">
+      <p>
+        <strong>Nota ética:</strong> Este site tem caráter informativo e segue o Código de Ética Profissional do Psicólogo. Em situações de crise aguda ou emergência emocional imediata, entre em contato gratuitamente com o <strong>CVV (Centro de Valorização da Vida)</strong> pelo telefone <span class="mono">188</span> (disponível 24 horas).
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante Discreto de Agendamento -->
+  <a
+    href="https://wa.me/5521992833597?text=Ol%C3%A1%2C%20Josu%C3%A9.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20saber%20sobre%20hor%C3%A1rios%20de%20atendimento."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-cta js-whatsapp-link"
+    id="floatingCta"
+    aria-label="Agendar conversa pelo WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span class="floating-cta__label">Agendar no WhatsApp</span>
+  </a>
+
+  <script src="tree-scroll.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
